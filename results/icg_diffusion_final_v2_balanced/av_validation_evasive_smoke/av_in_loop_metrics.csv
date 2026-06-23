@@ -1,0 +1,6 @@
+seed_index,rollout_index,scenario,method,ego_id,agent_ids,steps,collision,near_miss,low_ttc,hard_brake,route_failure,danger_exposure,ego_failure,success,min_distance,min_ttc,min_pet,max_drac,max_deceleration,hard_brake_count,emergency_brake_count,final_deviation
+192,0,DR_USA_Intersection_EP1,final_v2_balanced_evasive_smoke,31,10 47,31,1,1,1,1,0,1,1,0,0.48789298610354154,0.18664675978783266,0.0,39.83797847592266,6.0,29,31,2.766042639727432
+192,1,DR_USA_Intersection_EP1,final_v2_balanced_evasive_smoke,31,10 47,31,1,1,1,1,0,1,1,0,0.48789298610354154,0.18664675978783266,0.0,39.83797847592266,6.0,21,31,2.766042639727432
+192,2,DR_USA_Intersection_EP1,final_v2_balanced_evasive_smoke,31,10 47,31,1,1,1,1,0,1,1,0,0.48789298610354154,0.18664675978783266,0.0,39.83797847592266,6.0,20,31,2.766042639727432
+192,3,DR_USA_Intersection_EP1,final_v2_balanced_evasive_smoke,31,10 47,31,1,1,1,1,0,1,1,0,0.48789298610354154,0.18664675978783266,0.0,39.83797847592266,6.0,29,31,2.766042639727432
+192,4,DR_USA_Intersection_EP1,final_v2_balanced_evasive_smoke,31,10 47,31,1,1,1,1,0,1,1,0,0.48789298610354154,0.18664675978783266,0.0,39.83797847592266,6.0,27,31,2.766042639727432

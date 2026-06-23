@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+  \centering
+  \caption{ICG refine intercept-strength sweep under replay hazards and evasive ego control.}
+  \label{tab:refine_strength_sweep}
+  \begin{tabular}{llccccccc}
+    \toprule
+    Point & Params & Danger & Collision & Near-miss & Low-TTC & Min dist & PET & Final dev \\
+    \midrule
+    No refine & no\_risk\_refine=true & 0.630 & 0.530 & 0.540 & 0.420 & 5.534 & 0.509 & 3.409 \\
+    Very weak & offset=8.0,min\_step=14,max\_step=22 & 1.000 & 0.110 & 0.130 & 0.800 & 5.275 & 0.356 & 4.685 \\
+    Weak & offset=6.0,min\_step=12,max\_step=20 & 1.000 & 0.110 & 0.130 & 1.000 & 4.386 & 0.261 & 4.916 \\
+    Near-miss & offset=4.5,min\_step=10,max\_step=18 & 1.000 & 0.310 & 0.330 & 1.000 & 3.501 & 0.214 & 5.061 \\
+    Mild & offset=3.5,min\_step=8,max\_step=16 & 1.000 & 0.910 & 1.000 & 1.000 & 2.699 & 0.000 & 5.124 \\
+    Medium & offset=2.0,min\_step=4,max\_step=10 & 1.000 & 1.000 & 1.000 & 1.000 & 1.270 & 0.000 & 5.268 \\
+    Strong/current & offset=-0.4,min\_step=1,max\_step=5 & 0.800 & 0.600 & 0.600 & 0.800 & 3.029 & 0.275 & 4.372 \\
+    \midrule
+    TimeGAN & baseline & 0.230 & 0.080 & 0.090 & 0.090 & 17.222 & 0.767 & 7.066 \\
+    TTS-GAN & baseline & 0.100 & 0.040 & 0.040 & 0.040 & 23.128 & 0.912 & 4.202 \\
+    DiffSCTG & baseline & 0.540 & 0.390 & 0.260 & 0.240 & 4.352 & 0.262 & 6.995 \\
+    MADDPG-Risk & baseline & 0.390 & 0.090 & 0.060 & 0.230 & 7.346 & 0.800 & 5.083 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

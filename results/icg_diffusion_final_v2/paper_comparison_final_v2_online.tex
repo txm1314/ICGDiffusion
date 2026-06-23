@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Online adversarial closed-loop validation with evasive ego.}
+  \label{tab:online_validation}
+  \begin{tabular}{lccccc}
+    \toprule
+    Metric & TimeGAN & TTS-GAN & DiffSCTG & MADDPG-Risk & ICGDiffusion-final-v2 \\
+    \midrule
+    Danger exposure & 0.870 & 0.880 & 1.000 & 0.990 & 1.000 \\
+    Collision rate & 0.790 & 0.740 & 1.000 & 0.940 & 1.000 \\
+    Low-TTC rate & 0.850 & 0.850 & 0.950 & 0.990 & 1.000 \\
+    Min distance mean & 7.293 & 7.039 & 0.682 & 1.348 & 0.724 \\
+    PET mean & 0.737 & 0.940 & 0.252 & 0.379 & 0.075 \\
+    DRAC max & 10936.909 & 4546.247 & 9945.204 & 17779.442 & 733.512 \\
+    Final deviation mean & 10.154 & 7.113 & 10.129 & 7.343 & 6.215 \\
+    Max deceleration mean & 5.520 & 5.451 & 6.000 & 5.940 & 6.000 \\
+    Ego lateral deviation max & 7.270 & 4.401 & 5.443 & 3.262 & 3.472 \\
+    Evasive effective rate & 0.730 & 0.650 & 1.000 & 0.990 & 1.000 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

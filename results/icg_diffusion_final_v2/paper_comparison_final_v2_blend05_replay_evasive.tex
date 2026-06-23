@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Candidate main comparison under replay hazards and evasive ego control.}
+  \label{tab:blend05_replay_evasive}
+  \begin{tabular}{lccccc}
+    \toprule
+    Metric & TimeGAN & TTS-GAN & DiffSCTG & MADDPG-Risk & ICGDiffusion-final-v2-blend05 \\
+    \midrule
+    Danger exposure & 0.230 & 0.100 & 0.540 & 0.390 & 0.800 \\
+    Collision rate & 0.080 & 0.040 & 0.390 & 0.090 & 0.600 \\
+    Low-TTC rate & 0.090 & 0.040 & 0.240 & 0.230 & 0.800 \\
+    Near-miss rate & 0.090 & 0.040 & 0.260 & 0.060 & 0.600 \\
+    Min distance mean & 17.222 & 23.128 & 4.352 & 7.346 & 3.045 \\
+    PET mean & 0.767 & 0.912 & 0.262 & 0.800 & 0.275 \\
+    DRAC max & 54.837 & 30.349 & 46.828 & 60.123 & 29483.814 \\
+    Final deviation mean & 7.066 & 4.202 & 6.995 & 5.083 & 4.313 \\
+    Max deceleration mean & 2.427 & 1.697 & 4.050 & 3.247 & 4.919 \\
+    Ego lateral deviation max & 5.881 & 6.857 & 9.348 & 6.770 & 5.561 \\
+    Evasive effective rate & 0.560 & 0.390 & 1.000 & 0.900 & 1.000 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

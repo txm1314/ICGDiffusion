@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Source-matched closed-loop validation on common unsignalized-intersection conflict windows.}
+  \label{tab:source_matched_compact}
+  \begin{tabular}{lrrrrrrrr}
+    \toprule
+    Method & Collision & Near-miss & Min dist & PET & Danger$^\dagger$ & Low-TTC & Route fail & Final dev \\
+    \midrule
+    TimeGAN & 0.150 & 0.140 & 14.772 & 0.333 & 0.370 & 0.240 & 0.050 & 2.290 \\
+    TTS-GAN & 0.120 & 0.060 & 21.451 & 0.500 & 0.250 & 0.090 & 0.110 & 2.628 \\
+    DiffSCTG & 0.860 & 0.600 & 2.471 & 0.238 & 0.940 & 0.210 & 0.120 & 3.796 \\
+    MADDPG-Risk & 0.100 & 0.000 & 6.457 & 0.400 & 0.550 & 0.050 & 0.100 & 3.360 \\
+    ICGDiffusion & 0.750 & 0.750 & 3.038 & 0.153 & 0.950 & 0.850 & 0.150 & 3.551 \\
+    \bottomrule
+  \end{tabular}
+  \vspace{2pt}
+  \footnotesize Source windows are the top-20 conflict-controllability windows from an unsignalized-intersection conflict seed pool. Results characterize relative risk shape on this conflict subset with a rule-based evasive ego. $^\dagger$Danger exposure is secondary because it can saturate through low-TTC.
+\end{table}

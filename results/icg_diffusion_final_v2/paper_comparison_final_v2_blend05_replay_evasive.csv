@@ -1,0 +1,14 @@
+Protocol,hazard_policy=replay; ego_policy=evasive; risk_refine_blend=0.5 for ICG; 100 rollouts per method
+
+Metric,TimeGAN,TTS-GAN,DiffSCTG,MADDPG-Risk,ICGDiffusion-final-v2-blend05
+Danger exposure,0.2300,0.1000,0.5400,0.3900,0.8000
+Collision rate,0.0800,0.0400,0.3900,0.0900,0.6000
+Low-TTC rate,0.0900,0.0400,0.2400,0.2300,0.8000
+Near-miss rate,0.0900,0.0400,0.2600,0.0600,0.6000
+Min distance mean,17.2223,23.1285,4.3521,7.3459,3.0449
+PET mean,0.7667,0.9125,0.2620,0.8000,0.2750
+DRAC max,54.8370,30.3488,46.8284,60.1229,29483.8139
+Final deviation mean,7.0663,4.2024,6.9955,5.0834,4.3133
+Max deceleration mean,2.4268,1.6972,4.0500,3.2474,4.9192
+Ego lateral deviation max,5.8808,6.8571,9.3481,6.7701,5.5613
+Evasive effective rate,0.5600,0.3900,1.0000,0.9000,1.0000

@@ -1,0 +1,38 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Comparison of trajectory generation methods.}
+  \label{tab:comparison}
+  \begin{tabular}{lccccc}
+    \toprule
+    & TimeGAN & TTS-GAN & DiffSCTG & MADDPG-Risk & ICGDiffusion-final-v2 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Safety Metrics (AV-in-the-Loop)}} \\
+    \midrule
+    Danger Exposure Rate & 0.290 & 0.130 & 0.590 & 0.270 & 0.800 \\
+    Collision Rate & 0.100 & 0.040 & 0.460 & 0.130 & 0.600 \\
+    Near Miss Rate & 0.060 & 0.010 & 0.290 & 0.080 & 0.600 \\
+    Low TTC Rate & 0.160 & 0.060 & 0.460 & 0.190 & 0.800 \\
+    Hard Brake Rate & 0.210 & 0.120 & 0.410 & 0.240 & 0.800 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Ego AV Performance}} \\
+    \midrule
+    Ego Failure Rate & 0.510 & 0.290 & 0.800 & 0.510 & 1.000 \\
+    Route Failure Rate & 0.460 & 0.270 & 0.580 & 0.470 & 0.400 \\
+    Success Rate & 0.490 & 0.710 & 0.200 & 0.490 & 0.000 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Distance & TTC}} \\
+    \midrule
+    Min Distance Mean (m) & 16.759 & 22.897 & 3.839 & 6.973 & 3.497 \\
+    Min Distance Min (m) & 0.570 & 0.902 & 0.036 & 0.184 & 0.290 \\
+    Min TTC Mean (s) & 4.515 & 5.366 & 2.018 & 3.524 & 2.365 \\
+    \midrule
+    \multicolumn{6}{l}{\textbf{Comfort & Control}} \\
+    \midrule
+    Max Deceleration Mean (m/s²) & 2.534 & 1.810 & 4.230 & 3.151 & 4.919 \\
+    Hard Brake Count Mean & 1.860 & 1.450 & 7.740 & 3.970 & 12.200 \\
+    Emergency Brake Count Mean & 9.990 & 5.850 & 20.420 & 17.890 & 21.200 \\
+    Final Deviation Mean (m) & 8.283 & 4.503 & 6.587 & 7.198 & 4.486 \\
+    \midrule
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,7 @@
+Metric,TimeGAN,TTS-GAN,DiffSCTG,MADDPG-Risk,ICGDiffusion-final-v2
+Danger exposure (higher is more critical),0.290,0.130,0.590,0.270,0.800
+Collision rate (higher is more critical),0.100,0.040,0.460,0.130,0.600
+Low-TTC rate (higher is more critical),0.160,0.060,0.460,0.190,0.800
+Min distance mean (lower is more critical),16.759,22.897,3.839,6.973,3.497
+Final deviation mean (lower is more route-consistent),8.283,4.503,6.587,7.198,4.486
+Max deceleration mean (higher means stronger ego response),2.534,1.810,4.230,3.151,4.919

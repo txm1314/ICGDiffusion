@@ -1,0 +1,8 @@
+Metric,Full,w/o-Guidance,w/o-RiskRefine,w/o-SupportGuidance,w/o-ConflictGraph,w/o-ProfileSelector
+Danger exposure (higher is more critical),0.800,0.800,0.520,0.800,0.800,1.000
+Collision rate (higher is more critical),0.600,0.800,0.280,0.800,0.800,1.000
+Low-TTC rate (higher is more critical),0.800,0.800,0.130,0.800,0.800,1.000
+Min distance mean (lower is more critical),3.497,2.308,8.388,2.308,2.308,0.621
+Final deviation mean (lower is more route-consistent),4.486,2.944,4.788,2.944,2.950,17.822
+Max deceleration mean (higher means stronger ego response),4.919,4.919,4.079,4.919,4.919,6.000
+Route failure rate (lower is more route-consistent),0.400,0.200,0.380,0.200,0.200,1.000

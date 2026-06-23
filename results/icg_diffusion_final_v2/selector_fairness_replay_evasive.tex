@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Selector fairness diagnostic under replay hazards and evasive ego control.}
+  \label{tab:selector_fairness}
+  \begin{tabular}{llcccccccc}
+    \toprule
+    Group & Method & Seeds & Rollouts & Danger & Collision & Low-TTC & Route fail & Min dist & Final dev \\
+    \midrule
+    baseline & TimeGAN & 1800 & 1800 & 0.230 & 0.080 & 0.090 & 0.400 & 17.222 & 7.066 \\
+    baseline & TTS-GAN & 100 & 100 & 0.100 & 0.040 & 0.040 & 0.230 & 23.128 & 4.202 \\
+    baseline & DiffSCTG & 100 & 100 & 0.540 & 0.390 & 0.240 & 0.580 & 4.352 & 6.995 \\
+    baseline & MADDPG-Risk & 100 & 100 & 0.390 & 0.090 & 0.230 & 0.310 & 7.346 & 5.083 \\
+    ICG\_selector\_off & ICG-full-selector-off & 100 & 100 & 0.940 & 0.810 & 0.910 & 0.770 & 2.305 & 11.988 \\
+    ICG\_selector\_off & ICG-no-refine-selector-off & 100 & 100 & 0.730 & 0.260 & 0.630 & 0.720 & 4.687 & 10.564 \\
+    ICG\_selected & ICG-full-selected-5x20 & 5 & 100 & 0.800 & 0.600 & 0.800 & 0.400 & 3.029 & 4.372 \\
+    ICG\_selected & ICG-no-refine-selected-5x20 & 5 & 100 & 0.630 & 0.530 & 0.420 & 0.000 & 5.534 & 3.409 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

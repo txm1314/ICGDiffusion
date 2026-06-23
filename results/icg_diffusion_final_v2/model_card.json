@@ -1,0 +1,11 @@
+{
+  "name": "ICGDiffusion",
+  "description": "Intersection conflict-graph guided diffusion for realistic safety-critical trajectory generation.",
+  "agent_slots": 2,
+  "seq_len": 40,
+  "history_len": 8,
+  "num_training_samples": 1342,
+  "best_loss": 0.015345547747399126,
+  "loaded_from": "D:\\BaiduNetdiskDownload\\\u6570\u636e\u96c6\\generated_tracks\\icg_diffusion_prior_v1\\icg_diffusion_model.pt",
+  "output_semantics": "Generated non-ego agents are replay hazards; ego is anchored to real INTERACTION seeds."
+}

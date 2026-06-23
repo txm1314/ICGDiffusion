@@ -1,0 +1,9 @@
+epoch   25/200  G=1.0005  D=1.3465
+epoch   50/200  G=1.4483  D=1.0656
+epoch   75/200  G=1.6360  D=1.1081
+epoch  100/200  G=1.7446  D=0.9718
+epoch  125/200  G=2.0172  D=0.9036
+epoch  150/200  G=1.8979  D=0.9345
+epoch  175/200  G=1.8325  D=0.9369
+epoch  200/200  G=1.7856  D=0.9108
+training complete, model saved to generated_tracks\ttsgan_baseline\ttsgan_model.pt

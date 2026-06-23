@@ -1,0 +1,32 @@
+{
+  "source_seed_file": "D:\\BaiduNetdiskDownload\\\u6570\u636e\u96c6\\generated_tracks\\maddpg_intersection_seeds_conflict_v2.csv",
+  "selector_config": "D:\\BaiduNetdiskDownload\\\u6570\u636e\u96c6\\generated_tracks\\icg_diffusion_final_v2_balanced\\generation_config.json",
+  "top_k": 20,
+  "rollouts_per_source": 5,
+  "num_rollouts": 100,
+  "selected_original_seed_indices": [
+    192,
+    240,
+    43,
+    14,
+    205,
+    36,
+    117,
+    122,
+    191,
+    41,
+    132,
+    85,
+    94,
+    90,
+    106,
+    148,
+    114,
+    55,
+    115,
+    137
+  ],
+  "matched_seed_file": "D:\\BaiduNetdiskDownload\\\u6570\u636e\u96c6\\baseline_datasets\\source_matched_round5\\matched_source_seeds.csv",
+  "gan_data_path": "D:\\BaiduNetdiskDownload\\\u6570\u636e\u96c6\\baseline_datasets\\source_matched_round5\\matched_windows_14.npz",
+  "diffusion_data_path": "D:\\BaiduNetdiskDownload\\\u6570\u636e\u96c6\\baseline_datasets\\source_matched_round5\\matched_windows_disp40.npz"
+}

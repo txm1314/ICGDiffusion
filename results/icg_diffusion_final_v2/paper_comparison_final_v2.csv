@@ -1,0 +1,36 @@
+Safety Metrics (AV-in-the-Loop)
+Metric,TimeGAN,TTS-GAN,DiffSCTG,MADDPG-Risk,ICGDiffusion-final-v2
+Danger Exposure Rate,0.2900,0.1300,0.5900,0.2700,0.8000
+Collision Rate,0.1000,0.0400,0.4600,0.1300,0.6000
+Near Miss Rate,0.0600,0.0100,0.2900,0.0800,0.6000
+Low TTC Rate,0.1600,0.0600,0.4600,0.1900,0.8000
+Hard Brake Rate,0.2100,0.1200,0.4100,0.2400,0.8000
+
+Ego AV Performance
+Metric,TimeGAN,TTS-GAN,DiffSCTG,MADDPG-Risk,ICGDiffusion-final-v2
+Ego Failure Rate,0.5100,0.2900,0.8000,0.5100,1.0000
+Route Failure Rate,0.4600,0.2700,0.5800,0.4700,0.4000
+Success Rate,0.4900,0.7100,0.2000,0.4900,0.0000
+
+Distance & TTC
+Metric,TimeGAN,TTS-GAN,DiffSCTG,MADDPG-Risk,ICGDiffusion-final-v2
+Min Distance Mean (m),16.7588,22.8973,3.8393,6.9732,3.4968
+Min Distance Min (m),0.5701,0.9024,0.0364,0.1844,0.2897
+Min TTC Mean (s),4.5153,5.3658,2.0185,3.5239,2.3648
+
+Comfort & Control
+Metric,TimeGAN,TTS-GAN,DiffSCTG,MADDPG-Risk,ICGDiffusion-final-v2
+Max Deceleration Mean (m/s²),2.5342,1.8095,4.2300,3.1508,4.9192
+Hard Brake Count Mean,1.8600,1.4500,7.7400,3.9700,12.2000
+Emergency Brake Count Mean,9.9900,5.8500,20.4200,17.8900,21.2000
+Final Deviation Mean (m),8.2833,4.5027,6.5868,7.1978,4.4859
+
+Offline Trajectory Statistics
+Metric,TimeGAN,TTS-GAN,DiffSCTG,MADDPG-Risk,ICGDiffusion-final-v2
+speed_mean,6.6844,3.6339,4.8778,1.5262,5.5795
+speed_max,11.8493,14.6950,10.3432,11.4206,6.9967
+accel_mean,0.0023,3.0025,2.2442,1.0317,1.5160
+accel_max,3.1185,6.0000,6.0000,5.8712,10.0000
+jerk_mean,0.0386,37.4123,30.7694,2.0814,3.6140
+min_distance_mean,23.9299,12.4691,17.7560,20.7941,14.9997
+min_distance_min,2.2100,0.0399,0.4414,1.1421,2.3584

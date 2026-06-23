@@ -1,0 +1,9 @@
+Metric,Full,w/o-Guidance,w/o-RiskRefine,w/o-SupportGuidance,w/o-ConflictGraph,w/o-ProfileSelector
+Danger exposure (higher is more critical),0.8000,0.8000,0.5200,0.8000,0.8000,1.0000
+Collision rate (higher is more critical),0.6000,0.8000,0.2800,0.8000,0.8000,1.0000
+Low-TTC rate (higher is more critical),0.8000,0.8000,0.1300,0.8000,0.8000,1.0000
+Min distance mean (lower is more critical),3.4415,2.2636,8.3464,2.2636,2.2636,0.9897
+PET mean (lower is more critical),0.2500,0.2000,1.1116,0.2000,0.2000,0.0000
+DRAC max (higher is more critical),1109.0084,1109.0084,204.9236,1109.0084,1109.0084,589.4208
+Final deviation mean (lower is more route-consistent),3.0727,1.5435,3.3881,1.5435,1.5494,18.4705
+Route failure rate (lower is more route-consistent),0.2000,0.0000,0.1800,0.0000,0.0000,1.0000

@@ -1,0 +1,67 @@
+[
+  {
+    "method": "TimeGAN",
+    "num_rollouts": 100.0,
+    "collision_rate": 0.15,
+    "near_miss_rate": 0.14,
+    "min_distance_mean": 14.771610656303817,
+    "min_pet_mean_finite": 0.3333333333333333,
+    "danger_exposure_rate": 0.37,
+    "low_ttc_rate": 0.24,
+    "route_failure_rate": 0.05,
+    "final_deviation_mean": 2.2901343927160713,
+    "evasive_effective_rate": 0.61
+  },
+  {
+    "method": "TTS-GAN",
+    "num_rollouts": 100.0,
+    "collision_rate": 0.12,
+    "near_miss_rate": 0.06,
+    "min_distance_mean": 21.45084143323853,
+    "min_pet_mean_finite": 0.5,
+    "danger_exposure_rate": 0.25,
+    "low_ttc_rate": 0.09,
+    "route_failure_rate": 0.11,
+    "final_deviation_mean": 2.6283339684712974,
+    "evasive_effective_rate": 0.6
+  },
+  {
+    "method": "DiffSCTG",
+    "num_rollouts": 100.0,
+    "collision_rate": 0.86,
+    "near_miss_rate": 0.6,
+    "min_distance_mean": 2.471281248205885,
+    "min_pet_mean_finite": 0.23800000000000002,
+    "danger_exposure_rate": 0.94,
+    "low_ttc_rate": 0.21,
+    "route_failure_rate": 0.12,
+    "final_deviation_mean": 3.7960166141372667,
+    "evasive_effective_rate": 0.98
+  },
+  {
+    "method": "MADDPG-Risk",
+    "num_rollouts": 100.0,
+    "collision_rate": 0.1,
+    "near_miss_rate": 0.0,
+    "min_distance_mean": 6.457118179357747,
+    "min_pet_mean_finite": 0.4,
+    "danger_exposure_rate": 0.55,
+    "low_ttc_rate": 0.05,
+    "route_failure_rate": 0.1,
+    "final_deviation_mean": 3.3603032639108803,
+    "evasive_effective_rate": 0.95
+  },
+  {
+    "method": "ICGDiffusion",
+    "num_rollouts": 100.0,
+    "collision_rate": 0.75,
+    "near_miss_rate": 0.75,
+    "min_distance_mean": 3.0381362863020036,
+    "min_pet_mean_finite": 0.15294117647058822,
+    "danger_exposure_rate": 0.95,
+    "low_ttc_rate": 0.85,
+    "route_failure_rate": 0.15,
+    "final_deviation_mean": 3.5509578629647756,
+    "evasive_effective_rate": 1.0
+  }
+]

@@ -1,0 +1,19 @@
+\begin{table}[t]
+  \centering
+  \caption{Ablation study with evasive ego policy.}
+  \label{tab:icg-ablation-final-v2-evasive}
+  \begin{tabular}{lcccccc}
+    \toprule
+    Metric & Full & w/o-Guidance & w/o-RiskRefine & w/o-SupportGuidance & w/o-ConflictGraph & w/o-ProfileSelector \\
+    \midrule
+    Danger exposure $\uparrow$ & 0.800 & 0.800 & 0.520 & 0.800 & 0.800 & 1.000 \\
+    Collision rate $\uparrow$ & 0.600 & 0.800 & 0.280 & 0.800 & 0.800 & 1.000 \\
+    Low-TTC rate $\uparrow$ & 0.800 & 0.800 & 0.130 & 0.800 & 0.800 & 1.000 \\
+    Min distance mean $\downarrow$ & 3.442 & 2.264 & 8.346 & 2.264 & 2.264 & 0.990 \\
+    PET mean $\downarrow$ & 0.250 & 0.200 & 1.112 & 0.200 & 0.200 & 0.000 \\
+    DRAC max $\uparrow$ & 1109.008 & 1109.008 & 204.924 & 1109.008 & 1109.008 & 589.421 \\
+    Final deviation mean $\downarrow$ & 3.073 & 1.543 & 3.388 & 1.543 & 1.549 & 18.471 \\
+    Route failure rate $\downarrow$ & 0.200 & 0.000 & 0.180 & 0.000 & 0.000 & 1.000 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

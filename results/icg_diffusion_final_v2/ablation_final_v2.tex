@@ -1,0 +1,18 @@
+\begin{table}[t]
+  \centering
+  \caption{Ablation study of ICGDiffusion-final-v2 in closed-loop AV validation.}
+  \label{tab:icg-ablation-final-v2}
+  \begin{tabular}{lcccccc}
+    \toprule
+    Metric & Full & w/o-Guidance & w/o-RiskRefine & w/o-SupportGuidance & w/o-ConflictGraph & w/o-ProfileSelector \\
+    \midrule
+    Danger exposure $\uparrow$ & 0.800 & 0.800 & 0.520 & 0.800 & 0.800 & 1.000 \\
+    Collision rate $\uparrow$ & 0.600 & 0.800 & 0.280 & 0.800 & 0.800 & 1.000 \\
+    Low-TTC rate $\uparrow$ & 0.800 & 0.800 & 0.130 & 0.800 & 0.800 & 1.000 \\
+    Min distance mean $\downarrow$ & 3.497 & 2.308 & 8.388 & 2.308 & 2.308 & 0.621 \\
+    Final deviation mean $\downarrow$ & 4.486 & 2.944 & 4.788 & 2.944 & 2.950 & 17.822 \\
+    Max deceleration mean $\uparrow$ & 4.919 & 4.919 & 4.079 & 4.919 & 4.919 & 6.000 \\
+    Route failure rate $\downarrow$ & 0.400 & 0.200 & 0.380 & 0.200 & 0.200 & 1.000 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

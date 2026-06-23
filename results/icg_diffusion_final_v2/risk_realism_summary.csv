@@ -1,0 +1,4 @@
+profile,danger_exposure_rate,collision_rate,near_miss_rate,low_ttc_rate,min_distance_mean,min_ttc_mean_finite,final_deviation_mean,ade_to_anchor_mean,fde_to_anchor_mean,speed_mean_mean,abs_accel_p95_mean,accel_violation_rate_at_6_mean,abs_jerk_p95_mean,offroad_rate_mean
+realistic,0.25,0.25,0.0,0.25,6.733701603876423,3.756108950655846,6.621803903118941,2.5967,5.13198,1.6619,3.69484,0.0,49.677,0.0
+balanced,0.8,0.6,0.6,0.8,3.4967628662277583,2.3648163004649687,4.485934824055023,5.27093,10.8592,5.49227,6.87632,0.0806452,35.2663,0.0
+attack,1.0,1.0,1.0,1.0,0.5581091977288754,0.18982420322586968,8.352283442746595,4.55986,9.01389,4.64525,6.56397,0.0774194,31.4397,0.0

@@ -1,0 +1,7 @@
+epoch   50/300  loss=0.052121
+epoch  100/300  loss=0.041806
+epoch  150/300  loss=0.037526
+epoch  200/300  loss=0.035391
+epoch  250/300  loss=0.032823
+epoch  300/300  loss=0.031991
+training complete, best_loss=0.029757

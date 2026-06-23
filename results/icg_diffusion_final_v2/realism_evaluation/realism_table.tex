@@ -1,0 +1,27 @@
+\begin{table}[t]
+  \centering
+  \caption{Realism evaluation of generated counterfactual trajectories.}
+  \label{tab:realism-evaluation}
+  \begin{tabular}{lccc}
+    \toprule
+    Metric & realistic & balanced & attack \\
+    \midrule
+    Speed mean (m/s) & 1.662 & 5.492 & 4.645 \\
+    Speed p95 (m/s) & 2.560 & 6.399 & 5.363 \\
+    Accel. p95 (m/s$^2$) & 3.695 & 6.876 & 6.564 \\
+    Jerk p95 (m/s$^3$) & 49.677 & 35.266 & 31.440 \\
+    Yaw-rate p95 (rad/s) & 6.630 & 1.743 & 1.935 \\
+    ADE to anchor (m) & 2.597 & 5.271 & 4.560 \\
+    FDE to anchor (m) & 5.132 & 10.859 & 9.014 \\
+    Speed delta to anchor (m/s) & 1.241 & 2.541 & 2.262 \\
+    Accel. delta to anchor (m/s$^2$) & 1.660 & 1.113 & 1.036 \\
+    Off-road rate & 0.000 & 0.000 & 0.000 \\
+    Speed violation & 0.000 & 0.000 & 0.000 \\
+    Accel. violation & 0.000 & 0.081 & 0.077 \\
+    Accel. violation @4 m/s$^2$ & 0.055 & 0.119 & 0.100 \\
+    Accel. violation @6 m/s$^2$ & 0.000 & 0.081 & 0.077 \\
+    Accel. violation @8 m/s$^2$ & 0.000 & 0.074 & 0.074 \\
+    Motion W1 to anchor & 5.428 & 4.514 & 4.049 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

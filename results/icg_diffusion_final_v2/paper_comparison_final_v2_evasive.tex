@@ -1,0 +1,19 @@
+\begin{table}[t]
+  \centering
+  \caption{AV-in-the-loop comparison with evasive ego policy.}
+  \label{tab:comparison-evasive}
+  \begin{tabular}{lccccc}
+    \toprule
+    Metric & TimeGAN & TTS-GAN & DiffSCTG & MADDPG-Risk & ICGDiffusion-final-v2 \\
+    \midrule
+    Danger exposure $\uparrow$ & 0.290 & 0.130 & 0.580 & 0.260 & 0.800 \\
+    Collision rate $\uparrow$ & 0.100 & 0.040 & 0.460 & 0.120 & 0.600 \\
+    Low-TTC rate $\uparrow$ & 0.160 & 0.060 & 0.450 & 0.190 & 0.800 \\
+    Min distance mean $\downarrow$ & 16.760 & 22.906 & 3.861 & 6.913 & 3.442 \\
+    PET mean $\downarrow$ & 1.042 & 0.736 & 0.227 & 0.237 & 0.250 \\
+    DRAC max $\uparrow$ & 56.271 & 26.266 & 509.916 & 934.697 & 1109.008 \\
+    Final deviation mean $\downarrow$ & 8.306 & 4.437 & 6.702 & 6.992 & 3.073 \\
+    Max deceleration mean $\uparrow$ & 2.504 & 1.810 & 4.290 & 3.181 & 4.919 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
